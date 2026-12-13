@@ -4,6 +4,7 @@ import 'movie_details_screen.dart';
 import 'categories_screen.dart';
 import 'favorites_screen.dart';
 
+
 class HomeScreen extends StatefulWidget {
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -146,7 +147,7 @@ class _HomeScreenState extends State<HomeScreen> {
               child: TextField(
                 onChanged: (value) => setState(() => query = value),
                 decoration: InputDecoration(
-                  hintText: "Search movies...",
+                  hintText: "Search movies...", 
                   prefixIcon: Icon(Icons.search),
                   filled: true,
                   fillColor: Color(0xFF18181F),

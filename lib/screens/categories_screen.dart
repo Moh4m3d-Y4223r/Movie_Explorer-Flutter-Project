@@ -5,7 +5,7 @@ import 'movie_details_screen.dart';
 
 class CategoriesScreen extends StatelessWidget {
 
-  final  categories = [
+  final categories = [
     "Action",
     "Sci-Fi",
     "Drama",

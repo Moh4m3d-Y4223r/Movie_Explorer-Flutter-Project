@@ -152,4 +152,5 @@ var movies = [
   ),
 ];
 
+
 var favoriteMovies = <Movie>[];

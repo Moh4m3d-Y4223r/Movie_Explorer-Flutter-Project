@@ -27,7 +27,7 @@ class FavoritesScreenState extends State<FavoritesScreen> {
                   Icon(
                     Icons.favorite_border,
                     size: 70,
-                    color: Colors.grey,
+                    color: const Color.fromARGB(255, 98, 88, 88),
                   ),
 
                   SizedBox(height: 15),
